@@ -1,0 +1,100 @@
+{
+  "_comment": "The 13 tracker series (12 commodities, lettuce split). 'patterns' are case-insensitive regexes matched against the MARS 'commodity' field; the first series whose pattern matches takes the quote. The names that actually matched are listed in data/processed/qa_report.txt section 2 for review (VERIFY_CHECKLIST item 3).",
+  "window_start": "2024-01-01",
+  "commodities": [
+    {
+      "id": "tomatoes",
+      "label": "Tomatoes",
+      "patterns": [
+        "^tomatoes$"
+      ]
+    },
+    {
+      "id": "lettuce-iceberg",
+      "label": "Lettuce, iceberg",
+      "patterns": [
+        "^lettuce,? iceberg"
+      ]
+    },
+    {
+      "id": "lettuce-romaine",
+      "label": "Lettuce, romaine",
+      "patterns": [
+        "^lettuce,? romaine",
+        "^romaine"
+      ]
+    },
+    {
+      "id": "potatoes",
+      "label": "Potatoes",
+      "patterns": [
+        "^potatoes$"
+      ]
+    },
+    {
+      "id": "onions",
+      "label": "Onions, dry",
+      "patterns": [
+        "^onions,? dry",
+        "^onions$"
+      ]
+    },
+    {
+      "id": "carrots",
+      "label": "Carrots",
+      "patterns": [
+        "^carrots$"
+      ]
+    },
+    {
+      "id": "broccoli",
+      "label": "Broccoli",
+      "patterns": [
+        "^broccoli$"
+      ]
+    },
+    {
+      "id": "strawberries",
+      "label": "Strawberries",
+      "patterns": [
+        "^strawberries$"
+      ]
+    },
+    {
+      "id": "apples",
+      "label": "Apples",
+      "patterns": [
+        "^apples$"
+      ]
+    },
+    {
+      "id": "oranges",
+      "label": "Oranges",
+      "patterns": [
+        "^oranges$"
+      ]
+    },
+    {
+      "id": "grapes",
+      "label": "Grapes",
+      "patterns": [
+        "^grapes,? table",
+        "^grapes$"
+      ]
+    },
+    {
+      "id": "avocados",
+      "label": "Avocados",
+      "patterns": [
+        "^avocados$"
+      ]
+    },
+    {
+      "id": "watermelons",
+      "label": "Watermelons",
+      "patterns": [
+        "^watermelons?$"
+      ]
+    }
+  ]
+}

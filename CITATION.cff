@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this resource, please cite it as below."
+type: dataset
+title: "The Specialty Crop Margin Tracker"
+version: "1.0.0"
+date-released: "[YYYY-MM-DD of the v1.0.0 release]"
+authors:
+  - family-names: "Adesiyan"
+    given-names: "Taiwo Fausiyat"
+    orcid: "https://orcid.org/0000-0002-2023-3624"
+    affiliation: "Middle Tennessee State University, Murfreesboro, Tennessee, USA"
+abstract: "Weekly shipping-point to terminal-market price spreads for fresh fruits and vegetables, matched by commodity, variety, package, origin, organic status and item size, rebuilt every Monday from USDA AMS Specialty Crops Market News."
+license: CC-BY-4.0
+repository-code: "https://github.com/Tlayem/specialty-crop-margin-tracker"
+url: "https://tlayem.github.io/specialty-crop-margin-tracker/"
+keywords:
+  - marketing margins
+  - price spreads
+  - fresh produce
+  - specialty crops
+  - USDA Market News
+  - terminal markets
+  - shipping point
