@@ -1,0 +1,15 @@
+{
+  "fixture": false,
+  "built_utc": "2026-12-20 23:41",
+  "window_start": "2024-01-01",
+  "first_week": "2024-01-01",
+  "latest_week": "2026-12-07",
+  "n_series_with_data": 13,
+  "n_lines_matched": 262,
+  "n_terminal_markets": 12,
+  "n_quotes_shipping": 238103,
+  "n_quotes_terminal": 1425317,
+  "median_latest_spread_share": 0.3149,
+  "draft": true,
+  "min_weeks": 8
+}

@@ -1,0 +1,167 @@
+{
+  "fixture": false,
+  "built_utc": "2026-12-20 23:41",
+  "window_start": "2024-01-01",
+  "latest_week": "2026-12-07",
+  "first_week": "2024-01-01",
+  "n_series_configured": 13,
+  "n_series_with_data": 13,
+  "n_lines_matched": 262,
+  "n_terminal_markets": 12,
+  "n_quotes_shipping": 238103,
+  "n_quotes_terminal": 1425317,
+  "n_line_weeks": 14123,
+  "median_latest_spread_share": 0.3149,
+  "n_headlines_in_latest_week": 13,
+  "spot_checks": [
+    {
+      "series": "apples",
+      "line": "granny smith|cartons tray pack|WA||conv",
+      "week": "2026-12-07",
+      "fob": 26.19,
+      "terminal": 38.46,
+      "spread": 12.28,
+      "spread_share": 0.3191,
+      "n_sizes": 7
+    },
+    {
+      "series": "avocados",
+      "line": "hass|cartons 2 layer|Mexico||conv",
+      "week": "2026-12-07",
+      "fob": 29.54,
+      "terminal": 40.89,
+      "spread": 11.36,
+      "spread_share": 0.2777,
+      "n_sizes": 7
+    },
+    {
+      "series": "broccoli",
+      "line": "|cartons|CA||conv",
+      "week": "2026-12-07",
+      "fob": 9.55,
+      "terminal": 22.5,
+      "spread": 12.95,
+      "spread_share": 0.5756,
+      "n_sizes": 1
+    },
+    {
+      "series": "carrots",
+      "line": "baby peeled|cartons 30 1-lb film bags|CA||conv",
+      "week": "2026-12-07",
+      "fob": 22.75,
+      "terminal": 31.5,
+      "spread": 8.75,
+      "spread_share": 0.2778,
+      "n_sizes": 1
+    },
+    {
+      "series": "grapes",
+      "line": "white seedless type|18 lb containers bagged|Peru||conv",
+      "week": "2026-12-07",
+      "fob": 35.0,
+      "terminal": 45.79,
+      "spread": 10.79,
+      "spread_share": 0.2357,
+      "n_sizes": 3
+    },
+    {
+      "series": "lettuce-iceberg",
+      "line": "|cartons|CA||conv",
+      "week": "2026-12-07",
+      "fob": 15.25,
+      "terminal": 28.5,
+      "spread": 13.25,
+      "spread_share": 0.4649,
+      "n_sizes": 2
+    },
+    {
+      "series": "lettuce-romaine",
+      "line": "hearts|cartons 12 3-count packages|CA||conv",
+      "week": "2026-12-07",
+      "fob": 16.95,
+      "terminal": 28.0,
+      "spread": 11.05,
+      "spread_share": 0.3946,
+      "n_sizes": 1
+    },
+    {
+      "series": "onions",
+      "line": "yellow|50 lb sacks|WA||conv",
+      "week": "2026-12-07",
+      "fob": 10.5,
+      "terminal": 24.69,
+      "spread": 14.19,
+      "spread_share": 0.5747,
+      "n_sizes": 2
+    },
+    {
+      "series": "oranges",
+      "line": "navel|7/10 bushel cartons|CA||conv",
+      "week": "2026-12-07",
+      "fob": 21.29,
+      "terminal": 31.07,
+      "spread": 9.79,
+      "spread_share": 0.3149,
+      "n_sizes": 7
+    },
+    {
+      "series": "potatoes",
+      "line": "russet|50 lb cartons|ID||conv",
+      "week": "2026-12-07",
+      "fob": 21.57,
+      "terminal": 35.61,
+      "spread": 14.04,
+      "spread_share": 0.3942,
+      "n_sizes": 7
+    },
+    {
+      "series": "strawberries",
+      "line": "|flats 8 1-lb containers with lids|CA||conv",
+      "week": "2026-12-07",
+      "fob": 27.0,
+      "terminal": 37.0,
+      "spread": 10.0,
+      "spread_share": 0.2703,
+      "n_sizes": 1
+    },
+    {
+      "series": "tomatoes",
+      "line": "vine ripes|cartons 2 layer|Mexico||conv",
+      "week": "2026-12-07",
+      "fob": 80.45,
+      "terminal": 79.94,
+      "spread": -0.51,
+      "spread_share": -0.0064,
+      "n_sizes": 4
+    },
+    {
+      "series": "watermelons",
+      "line": "red flesh seedless type|cartons|Mexico||conv",
+      "week": "2026-12-07",
+      "fob": 32.17,
+      "terminal": 46.67,
+      "spread": 14.5,
+      "spread_share": 0.3107,
+      "n_sizes": 3
+    }
+  ],
+  "headline_lines": {
+    "apples": "granny smith|cartons tray pack|WA||conv",
+    "avocados": "hass|cartons 2 layer|Mexico||conv",
+    "broccoli": "|cartons|CA||conv",
+    "carrots": "baby peeled|cartons 30 1-lb film bags|CA||conv",
+    "grapes": "white seedless type|18 lb containers bagged|Peru||conv",
+    "lettuce-iceberg": "|cartons|CA||conv",
+    "lettuce-romaine": "hearts|cartons 12 3-count packages|CA||conv",
+    "onions": "yellow|50 lb sacks|WA||conv",
+    "oranges": "navel|7/10 bushel cartons|CA||conv",
+    "potatoes": "russet|50 lb cartons|ID||conv",
+    "strawberries": "|flats 8 1-lb containers with lids|CA||conv",
+    "tomatoes": "vine ripes|cartons 2 layer|Mexico||conv",
+    "watermelons": "red flesh seedless type|cartons|Mexico||conv"
+  },
+  "warnings": [
+    "6 unrecognised origin labels (section 3)"
+  ],
+  "failures": []
+}
