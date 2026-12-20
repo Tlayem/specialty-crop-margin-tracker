@@ -1,0 +1,59 @@
+name: Weekly rebuild
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"   # Mondays 11:17 UTC (05:17 Central)
+  workflow_dispatch:
+    inputs:
+      full_refresh:
+        description: "Refetch every month since 2024-01 (first run, or after a method change)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: rebuild
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      MARS_API_KEY: ${{ secrets.MARS_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 1 Discover schema and commodity names
+        run: python code/01_discover.py
+      - name: 2 Fetch quotes
+        run: python code/02_fetch.py ${{ inputs.full_refresh && '--full' || '' }}
+      - name: 3 Match and compute spreads
+        run: python code/03_build.py
+      - name: 4 QA (stops the deploy on a hard failure)
+        run: python code/04_qa.py
+      - name: 5 Site data
+        run: python code/05_site.py ${{ vars.SITE_FINAL == 'true' && '--final' || '' }}
+      - name: Commit data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data config site/data
+          git diff --cached --quiet || git commit -m "Weekly rebuild $(date -u +%Y-%m-%d)"
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
