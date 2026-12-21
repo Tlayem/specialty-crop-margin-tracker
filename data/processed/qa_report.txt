@@ -1,67 +1,67 @@
 SPECIALTY CROP MARGIN TRACKER — QA REPORT
-Built 2026-12-21 19:06 UTC
+Built 2026-12-21 20:46 UTC
 
 1. ROW COUNTS
-   quotes_shipping                 238,103
-   quotes_terminal               1,425,682
-   size_weeks_shipping              75,798
-   size_weeks_terminal_all         174,785
-   size_weeks_matched_all           31,358
-   lines_shipping                      505
-   lines_terminal                    2,995
-   lines_both_levels                   302
-   lines_matched                       262
-   rows_out                         68,037
+   quotes_shipping                 238,104
+   quotes_terminal               1,426,932
+   size_weeks_shipping              83,062
+   size_weeks_terminal_all         194,398
+   size_weeks_matched_all           30,832
+   lines_shipping                      577
+   lines_terminal                    3,880
+   lines_both_levels                   316
+   lines_matched                       270
+   rows_out                         63,692
 
 2. COVERAGE BY SERIES (All terminals)
    series           MARS names (ship / term)                     lines weeks  last week
    tomatoes         Tomatoes / Tomatoes                             10   155 2026-12-14
    lettuce-iceberg  Lettuce, Iceberg / Lettuce, Iceberg              6   155 2026-12-14
    lettuce-romaine  Lettuce, Romaine / Lettuce, Romaine             13   155 2026-12-14
-   potatoes         Potatoes / Potatoes                             48   155 2026-12-14
-   onions           Onions, Dry / Onions, Dry                       27   155 2026-12-14
+   potatoes         Potatoes / Potatoes                             53   155 2026-12-14
+   onions           Onions, Dry / Onions, Dry                       32   155 2026-12-14
    carrots          Carrots / Carrots                               10   155 2026-12-14
    broccoli         Broccoli / Broccoli                             11   155 2026-12-14
    strawberries     Strawberries / Strawberries                      5   154 2026-12-14
    apples           Apples / Apples                                 50   155 2026-12-14
-   oranges          Oranges / Oranges                               14   155 2026-12-14
-   grapes           Grapes / Grapes                                 34   154 2026-12-14
+   oranges          Oranges / Oranges                               17   155 2026-12-14
+   grapes           Grapes / Grapes                                 29   145 2026-12-14
    avocados         Avocados / Avocados                              7   155 2026-12-14
    watermelons      Watermelons / Watermelons                       27   145 2026-12-14
 
 3. ORIGINS NOT RECOGNISED AS A STATE CODE OR COUNTRY (kept as written)
-   terminal  ''                                        68,549 quotes
+   terminal  ''                                        68,606 quotes
    shipping  ''                                        13,820 quotes
    terminal  'US'                                           4 quotes
 
 4. SANITY
-   weeks with spread share < -25% (terminal far below f.o.b.): 439
-   weeks with markup > 4x: 91
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-03-25  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-04-01  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-04-08  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-04-15  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-04-22  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-04-29  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons 12 3-lb film bags | NY | 2024-05-06  fob 23.38  terminal 15.0  share -55.8%
-     apples | empire | cartons tray pack | NY | 2024-03-11  fob 30.0  terminal 23.62  share -27.0%
-     apples | empire | cartons tray pack | NY | 2024-03-18  fob 30.0  terminal 23.62  share -27.0%
-     apples | empire | cartons tray pack | NY | 2024-03-25  fob 30.0  terminal 23.62  share -27.0%
+   weeks with spread share < -25% (terminal far below f.o.b.): 219
+   weeks with markup > 4x: 85
+     apples | fuji | cartons 12 3-lb film bags | MI | 2024-01-22  fob 22.95  terminal 18.0  share -27.5%
+     apples | fuji | cartons 12 3-lb film bags | MI | 2024-01-29  fob 22.95  terminal 18.0  share -27.5%
+     apples | fuji | cartons tray pack | NY | 2024-03-25  fob 31.5  terminal 25.0  share -26.0%
+     apples | fuji | cartons tray pack | NY | 2024-04-01  fob 31.5  terminal 25.0  share -26.0%
+     apples | fuji | cartons tray pack | NY | 2024-04-08  fob 31.5  terminal 25.0  share -26.0%
+     apples | fuji | cartons tray pack | NY | 2024-04-15  fob 31.5  terminal 25.0  share -26.0%
+     apples | fuji | cartons tray pack | NY | 2024-04-22  fob 31.5  terminal 25.0  share -26.0%
+     apples | fuji | cartons tray pack | NY | 2024-04-29  fob 31.5  terminal 25.0  share -26.0%
+     apples | fuji | cartons tray pack | NY | 2024-05-06  fob 31.5  terminal 25.0  share -26.0%
+     apples | ginger gold | cartons 12 3-lb film bags | NY | 2024-10-07  fob 24.75  terminal 17.0  share -45.6%
 
 5. SPOT CHECKS — verify these against My Market News (latest week, headline line)
-   apples           granny smith|cartons tray pack|WA||conv          wk 2026-12-14  f.o.b. $27.12  terminal $38.43  spread $11.30 (29.4%)
-   avocados         hass|cartons 2 layer|Mexico||conv                wk 2026-12-14  f.o.b. $31.54  terminal $39.04  spread $7.49 (19.2%)
-   broccoli         |cartons|CA||conv                                wk 2026-12-14  f.o.b. $10.55  terminal $24.00  spread $13.45 (56.0%)
-   carrots          baby peeled|cartons 30 1-lb film bags|CA||conv   wk 2026-12-14  f.o.b. $22.75  terminal $33.50  spread $10.75 (32.1%)
-   grapes           red seedless|19 lb containers bagged|CA||conv    wk 2026-12-14  f.o.b. $27.95  terminal $41.75  spread $13.80 (33.1%)
-   lettuce-iceberg  |cartons|CA||conv                                wk 2026-12-14  f.o.b. $14.50  terminal $28.50  spread $14.00 (49.1%)
-   lettuce-romaine  hearts|cartons 12 3-count packages|CA||conv      wk 2026-12-14  f.o.b. $15.45  terminal $26.50  spread $11.05 (41.7%)
-   onions           yellow|50 lb sacks|WA||conv                      wk 2026-12-14  f.o.b. $10.50  terminal $24.69  spread $14.19 (57.5%)
-   oranges          navel|7/10 bushel cartons|CA||conv               wk 2026-12-14  f.o.b. $21.29  terminal $31.18  spread $9.89 (31.7%)
-   potatoes         russet|50 lb cartons|ID||conv                    wk 2026-12-14  f.o.b. $21.57  terminal $35.46  spread $13.89 (39.2%)
-   strawberries     |flats 8 1-lb containers with lids|CA||conv      wk 2026-12-14  f.o.b. $19.00  terminal $37.25  spread $18.25 (49.0%)
-   tomatoes         vine ripes|cartons 2 layer|Mexico||conv          wk 2026-12-14  f.o.b. $55.45  terminal $75.00  spread $19.55 (26.1%)
-   watermelons      red flesh seedless type|cartons|Mexico||conv     wk 2026-12-14  f.o.b. $38.00  terminal $55.12  spread $17.12 (31.1%)
+   apples           granny smith|cartons tray pack|WA||conv|wa extra wk 2026-12-14  f.o.b. $27.12  terminal $39.36  spread $12.23 (31.1%)
+   avocados         hass|cartons 2 layer|Mexico||conv|               wk 2026-12-14  f.o.b. $31.54  terminal $39.04  spread $7.49 (19.2%)
+   broccoli         |cartons|CA||conv|                               wk 2026-12-14  f.o.b. $10.55  terminal $24.00  spread $13.45 (56.0%)
+   carrots          baby peeled|cartons 30 1-lb film bags|CA||conv|  wk 2026-12-14  f.o.b. $22.75  terminal $33.50  spread $10.75 (32.1%)
+   grapes           red seedless|19 lb containers bagged|CA||conv|   wk 2026-12-14  f.o.b. $27.95  terminal $41.75  spread $13.80 (33.1%)
+   lettuce-iceberg  |cartons|CA||conv|                               wk 2026-12-14  f.o.b. $14.50  terminal $28.50  spread $14.00 (49.1%)
+   lettuce-romaine  hearts|cartons 12 3-count packages|CA||conv|     wk 2026-12-14  f.o.b. $15.45  terminal $26.50  spread $11.05 (41.7%)
+   onions           yellow|50 lb sacks|WA||conv|                     wk 2026-12-14  f.o.b. $10.50  terminal $24.88  spread $14.38 (57.8%)
+   oranges          navel|7/10 bushel cartons|CA||conv|shippers firs wk 2026-12-14  f.o.b. $22.29  terminal $33.04  spread $10.75 (32.5%)
+   potatoes         russet|50 lb cartons|ID||conv|u.s. one           wk 2026-12-14  f.o.b. $21.57  terminal $35.46  spread $13.89 (39.2%)
+   strawberries     |flats 8 1-lb containers with lids|CA||conv|     wk 2026-12-14  f.o.b. $19.00  terminal $37.25  spread $18.25 (49.0%)
+   tomatoes         vine ripes|cartons 2 layer|Mexico||conv|         wk 2026-12-14  f.o.b. $55.45  terminal $75.00  spread $19.55 (26.1%)
+   watermelons      red flesh seedless type|cartons|Mexico||conv|    wk 2026-12-14  f.o.b. $38.00  terminal $55.12  spread $17.12 (31.1%)
    How to check: open mymarketnews.ams.usda.gov, Custom Report → Specialty Crops → Shipping Point
    (and → Terminal), same commodity, variety, package, origin and dates; the size-level
    prices behind each number are in data/normalized/<level>/<series>/<month>.csv.gz.
