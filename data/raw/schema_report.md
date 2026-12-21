@@ -1,26 +1,26 @@
 # MARS schema report
 
-Generated 2026-12-21 19:55 UTC. 1054 reports in the catalogue; 59 chosen (23 shipping point, 36 terminal).
+Generated 2026-12-21 20:58 UTC. 1054 reports in the catalogue; 59 chosen (23 shipping point, 36 terminal).
 
 
 ## Shipping point
 
-- 2386 BR_FV110: Benton Harbor Shipping Point Fruit Prices (BR_FV110) (last 2026-12-18)
+- 2386 BR_FV110: Benton Harbor Shipping Point Fruit Prices (BR_FV110) (last 2026-12-21)
 - 2387 BR_FV120: Benton Harbor Shipping Point Vegetables Prices (BR_FV120) (last 2026-11-30)
-- 2388 BR_FV130: Benton Harbor Shipping Point Onions and Potatoes Prices (BR_FV130) (last 2026-12-18)
+- 2388 BR_FV130: Benton Harbor Shipping Point Onions and Potatoes Prices (BR_FV130) (last 2026-12-21)
 - 2389 CA_FV120: Columbia Shipping Point Vegetables Prices (CA_FV120) (last 2026-12-10)
 - 2390 FR_FV110: Fresno Shipping Point Fruit Prices (FR_FV110) (last 2026-12-18)
-- 2391 FR_FV120: Fresno Shipping Point Vegetables Prices (FR_FV120) (last 2026-12-14)
-- 2392 IF_FV110: Idaho Falls Shipping Point Fruit Prices (IF_FV110) (last 2026-12-18)
+- 2391 FR_FV120: Fresno Shipping Point Vegetables Prices (FR_FV120) (last 2026-12-21)
+- 2392 IF_FV110: Idaho Falls Shipping Point Fruit Prices (IF_FV110) (last 2026-12-21)
 - 2393 IF_FV130: Idaho Falls Shipping Point Onions and Potatoes Prices (IF_FV130) (last 2026-12-18)
 - 2402 IX_FV110: Phoenix Shipping Point Fruit Prices (IX_FV110) (last 2026-12-18)
 - 2403 IX_FV120: Phoenix Shipping Point Vegetables Prices (IX_FV120) (last 2026-12-18)
 - 2394 MB_FV110: Inwood Shipping Point Fruit Prices (MB_FV110) (last 2026-12-18)
-- 2395 MH_FV111: Miami Shipping Point Fruit Prices (MH_FV111) (last 2026-12-18)
-- 2396 MH_FV121: Miami Shipping Point Vegetables Prices (MH_FV121) (last 2026-12-18)
+- 2395 MH_FV111: Miami Shipping Point Fruit Prices (MH_FV111) (last 2026-12-21)
+- 2396 MH_FV121: Miami Shipping Point Vegetables Prices (MH_FV121) (last 2026-12-21)
 - 2398 ON_FV130: Onley Shipping Point Onions and Potatoes Prices (ON_FV130) (last 2025-07-29)
 - 2399 OR_FV110: Orlando Shipping Point Fruit Prices (OR_FV110) (last 2026-12-21)
-- 2401 OR_FV111: Orlando Shipping Point Fruit Imports Prices (OR_FV111) (last 2026-12-18)
+- 2401 OR_FV111: Orlando Shipping Point Fruit Imports Prices (OR_FV111) (last 2026-12-21)
 - 2400 OR_FV120: Orlando Shipping Point Vegetables Prices (OR_FV120) (last 2026-12-18)
 - 2404 RA_FV110: Raleigh Shipping Point Fruit Prices (RA_FV110) (last 2026-07-02)
 - 2405 RA_FV120: Raleigh Shipping Point Vegetables Prices (RA_FV120) (last 2026-12-14)
@@ -29,7 +29,7 @@ Generated 2026-12-21 19:55 UTC. 1054 reports in the catalogue; 59 chosen (23 shi
 - 2412 YA_FV110: YAKIMA Shipping Point Fruit Prices (YA_FV110) (last 2026-12-18)
 - 2413 YA_FV120: YAKIMA Shipping Point Vegetables Prices (YA_FV120) (last 2026-09-10)
 
-Probe: OR_FV110, week to 2026-12-21 — `https://marsapi.ams.usda.gov/services/v1.2/reports/2399/Report%20Details?q=report_date%3D12%2F15%2F2026%3A12%2F21%2F2026` — 5 rows
+Probe: BR_FV110, week to 2026-12-21 — `https://marsapi.ams.usda.gov/services/v1.2/reports/2386/Report%20Details?q=report_date%3D12%2F15%2F2026%3A12%2F21%2F2026` — 50 rows
 
 | our field | MARS key |
 |---|---|
@@ -59,52 +59,52 @@ All keys with an example value:
 
 - `appear`: 'N/A'
 - `basis_of_sale`: 'Sales F.O.B. Shipping Point and/or Delivered Sales, Shipping'
-- `commodity`: 'Strawberries'
-- `commodity_comments`: 'Palletizing and precooling included.'
+- `commodity`: 'Apples'
+- `commodity_comments`: 'None'
 - `cond`: 'N/A'
-- `demand_tone_comments`: 'MODERATE'
-- `district`: 'CENTRAL FLORIDA'
+- `demand_tone_comments`: 'FAIRLY GOOD'
+- `district`: 'MICHIGAN'
 - `env`: 'N/A'
-- `grade`: 'N/A'
+- `grade`: 'U.S. Extra Fancy'
 - `grp`: 'Fruits'
-- `high_price`: '28'
+- `high_price`: '30'
 - `import_export_flag`: 'D (domestic)'
 - `item_Size_Comment`: 'None'
-- `item_size`: 'medium'
-- `low_price`: '22'
-- `market_location_city`: 'Orlando (Oviedo) FOB SC'
-- `market_location_name`: 'Orlando (Oviedo) FOB SC'
+- `item_size`: '2 1/2" minimum'
+- `low_price`: '24'
+- `market_location_city`: 'Benton Harbor FOB SC'
+- `market_location_name`: 'Benton Harbor FOB SC'
 - `market_location_state`: 'N/A'
-- `market_tone_comments`: 'About Steady'
+- `market_tone_comments`: 'Steady'
 - `market_type`: 'Shipping Point'
-- `mostly_high_price`: '26'
-- `mostly_low_price`: '24'
-- `office_city`: 'Oviedo'
-- `office_name`: 'Orlando (Oviedo), Florida - SC'
-- `office_state`: 'FL'
+- `mostly_high_price`: 'None'
+- `mostly_low_price`: 'None'
+- `office_city`: 'Idaho Falls'
+- `office_name`: 'Benton Harbor (St. Joseph), Michigan - SC'
+- `office_state`: 'ID'
 - `organic`: 'N'
-- `pkg`: 'flats 8 1-lb containers with lids'
+- `pkg`: 'cartons 12 3-lb film bags'
 - `properties`: 'None'
-- `published_date`: '12/21/2026 12:16:45'
+- `published_date`: '12/21/2026 13:38:28'
 - `quality`: 'N/A'
-- `rep_cmt`: 'None'
+- `rep_cmt`: 'occasional higher and lower.'
 - `report_begin_date`: '12/21/2026'
 - `report_date`: '12/21/2026'
 - `report_end_date`: '12/21/2026'
-- `report_footer`: 'Source: USDA, AMS, Specialty Crops Market News\r\nOviedo, FL 3'
-- `report_narrative`: 'Plant City, FL          Rain Shower     62-66F\nMulberry, FL '
-- `report_title`: 'Orlando Shipping Point Fruit Prices (OR_FV110)'
-- `reporting_city`: 'Orlando (Oviedo), Florida'
+- `report_footer`: 'Source: USDA, AMS, Specialty Crops Market News\r\nIdaho Falls,'
+- `report_narrative`: 'Jeremy.kirby@usda.gov\nBenton Harbor MI Most Cloudy 37/44'
+- `report_title`: 'Benton Harbor Shipping Point Fruit Prices (BR_FV110)'
+- `reporting_city`: 'Benton Harbor (St. Joseph), Michigan'
 - `season`: '2026'
-- `slug_id`: '2399'
-- `slug_name`: 'OR_FV110'
+- `slug_id`: '2386'
+- `slug_name`: 'BR_FV110'
 - `special_notes`: 'None'
 - `storage`: 'N/A'
 - `supply_tone_comments`: 'None'
 - `unit_sales`: 'N/A'
-- `var`: 'N/A'
+- `var`: 'FUJI'
 
-Commodities in this issue (→ tracker series): Strawberries (→ strawberries)
+Commodities in this issue (→ tracker series): Apples (→ apples), Blueberries
 
 ## Terminal market
 
@@ -120,15 +120,15 @@ Commodities in this issue (→ tracker series): Strawberries (→ strawberries)
 - 2281 BP_FV010: Baltimore Terminal Market Fruit Prices (BP_FV010) (last 2026-12-21)
 - 2282 BP_FV020: Baltimore Terminal Market Vegetables Prices (BP_FV020) (last 2026-12-21)
 - 2283 BP_FV030: Baltimore Terminal Market Onions and Potatoes Prices (BP_FV030) (last 2026-12-21)
-- 2294 CA_FV010: Columbia Terminal Market Fruit Prices (CA_FV010) (last 2026-12-18)
-- 2295 CA_FV020: Columbia Terminal Market Vegetables Prices (CA_FV020) (last 2026-12-18)
-- 2296 CA_FV030: Columbia Terminal Market Onions and Potatoes Prices (CA_FV030) (last 2026-12-18)
+- 2294 CA_FV010: Columbia Terminal Market Fruit Prices (CA_FV010) (last 2026-12-21)
+- 2295 CA_FV020: Columbia Terminal Market Vegetables Prices (CA_FV020) (last 2026-12-21)
+- 2296 CA_FV030: Columbia Terminal Market Onions and Potatoes Prices (CA_FV030) (last 2026-12-21)
 - 2302 DU_FV010: Detroit Terminal Market Fruit Prices (DU_FV010) (last 2026-12-21)
 - 2303 DU_FV020: Detroit Terminal Market Vegetables Prices (DU_FV020) (last 2026-12-21)
 - 2304 DU_FV030: Detroit Terminal Market Onions and Potatoes Prices (DU_FV030) (last 2026-12-21)
 - 2306 HC_FV010: Los Angeles Terminal Market Fruit Prices (HC_FV010) (last 2026-12-18)
-- 2307 HC_FV020: Los Angeles Terminal Market Vegetables Prices (HC_FV020) (last 2026-12-18)
-- 2308 HC_FV030: Los Angeles Terminal Market Onions and Potatoes Prices (HC_FV030) (last 2026-12-18)
+- 2307 HC_FV020: Los Angeles Terminal Market Vegetables Prices (HC_FV020) (last 2026-12-21)
+- 2308 HC_FV030: Los Angeles Terminal Market Onions and Potatoes Prices (HC_FV030) (last 2026-12-21)
 - 2290 HX_FV010: Chicago Terminal Market Fruit Prices (HX_FV010) (last 2026-12-21)
 - 2291 HX_FV020: Chicago Terminal Market Vegetables Prices (HX_FV020) (last 2026-12-21)
 - 2292 HX_FV030: Chicago Terminal Market Onions and Potatoes Prices (HX_FV030) (last 2026-12-21)

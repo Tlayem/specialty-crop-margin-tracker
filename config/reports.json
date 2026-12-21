@@ -4,7 +4,7 @@
     "slug_id": "2386",
     "slug_name": "BR_FV110",
     "title": "Benton Harbor Shipping Point Fruit Prices (BR_FV110)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -18,7 +18,7 @@
     "slug_id": "2388",
     "slug_name": "BR_FV130",
     "title": "Benton Harbor Shipping Point Onions and Potatoes Prices (BR_FV130)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -39,14 +39,14 @@
     "slug_id": "2391",
     "slug_name": "FR_FV120",
     "title": "Fresno Shipping Point Vegetables Prices (FR_FV120)",
-    "last_report_date": "2026-12-14"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
     "slug_id": "2392",
     "slug_name": "IF_FV110",
     "title": "Idaho Falls Shipping Point Fruit Prices (IF_FV110)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -81,14 +81,14 @@
     "slug_id": "2395",
     "slug_name": "MH_FV111",
     "title": "Miami Shipping Point Fruit Prices (MH_FV111)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
     "slug_id": "2396",
     "slug_name": "MH_FV121",
     "title": "Miami Shipping Point Vegetables Prices (MH_FV121)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -109,7 +109,7 @@
     "slug_id": "2401",
     "slug_name": "OR_FV111",
     "title": "Orlando Shipping Point Fruit Imports Prices (OR_FV111)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -249,21 +249,21 @@
     "slug_id": "2294",
     "slug_name": "CA_FV010",
     "title": "Columbia Terminal Market Fruit Prices (CA_FV010)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "terminal",
     "slug_id": "2295",
     "slug_name": "CA_FV020",
     "title": "Columbia Terminal Market Vegetables Prices (CA_FV020)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "terminal",
     "slug_id": "2296",
     "slug_name": "CA_FV030",
     "title": "Columbia Terminal Market Onions and Potatoes Prices (CA_FV030)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "terminal",
@@ -298,14 +298,14 @@
     "slug_id": "2307",
     "slug_name": "HC_FV020",
     "title": "Los Angeles Terminal Market Vegetables Prices (HC_FV020)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "terminal",
     "slug_id": "2308",
     "slug_name": "HC_FV030",
     "title": "Los Angeles Terminal Market Onions and Potatoes Prices (HC_FV030)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "terminal",

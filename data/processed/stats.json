@@ -1,6 +1,6 @@
 {
   "fixture": false,
-  "built_utc": "2026-12-21 20:46",
+  "built_utc": "2026-12-21 21:01",
   "window_start": "2024-01-01",
   "latest_week": "2026-12-14",
   "first_week": "2024-01-01",
@@ -8,8 +8,8 @@
   "n_series_with_data": 13,
   "n_lines_matched": 270,
   "n_terminal_markets": 12,
-  "n_quotes_shipping": 238104,
-  "n_quotes_terminal": 1426932,
+  "n_quotes_shipping": 238144,
+  "n_quotes_terminal": 1427136,
   "n_line_weeks": 13864,
   "median_latest_spread_share": 0.3305,
   "n_headlines_in_latest_week": 13,

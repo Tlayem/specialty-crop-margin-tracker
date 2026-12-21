@@ -1,12 +1,12 @@
 SPECIALTY CROP MARGIN TRACKER — QA REPORT
-Built 2026-12-21 20:46 UTC
+Built 2026-12-21 21:01 UTC
 
 1. ROW COUNTS
-   quotes_shipping                 238,104
-   quotes_terminal               1,426,932
-   size_weeks_shipping              83,062
-   size_weeks_terminal_all         194,398
-   size_weeks_matched_all           30,832
+   quotes_shipping                 238,144
+   quotes_terminal               1,427,136
+   size_weeks_shipping              83,101
+   size_weeks_terminal_all         194,480
+   size_weeks_matched_all           30,854
    lines_shipping                      577
    lines_terminal                    3,880
    lines_both_levels                   316
@@ -30,7 +30,7 @@ Built 2026-12-21 20:46 UTC
    watermelons      Watermelons / Watermelons                       27   145 2026-12-14
 
 3. ORIGINS NOT RECOGNISED AS A STATE CODE OR COUNTRY (kept as written)
-   terminal  ''                                        68,606 quotes
+   terminal  ''                                        68,623 quotes
    shipping  ''                                        13,820 quotes
    terminal  'US'                                           4 quotes
 
