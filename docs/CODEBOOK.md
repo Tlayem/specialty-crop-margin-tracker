@@ -8,7 +8,7 @@
 | commodity | series label |
 | variety | MARS `variety`, lower-cased, whitespace collapsed; empty if not reported |
 | package | MARS `package`, lower-cased, whitespace collapsed |
-| origin | two-letter U.S. state code, combined code (e.g. `AZ-CA` from terminal "Arizona-California"), or country name. Terminal: MARS `origin`. Shipping point (no origin field): `district`, or for mixed import districts the first sentence of `commodity_comments`. A shipping-point quote from AZ or CA also counts toward AZ-CA lines. Unrecognised labels kept as written |
+| origin | two-letter U.S. state code, combined code (e.g. `AZ-CA` from "Arizona-California", `NC-SC` from "N Carolina-S Carolina"), or country name. Terminal: MARS `origin`. Shipping point (no origin field): `district`, or for mixed import districts the first sentence of `commodity_comments`. A shipping-point quote from AZ or CA also counts toward AZ-CA lines. Unrecognised labels kept as written |
 | env | growing environment (MARS `environment` / `env`, e.g. greenhouse); empty when N/A |
 | organic | `True` if MARS reports the quote as organic |
 | market | `All terminals` (every terminal city pooled) or one terminal market name |
@@ -28,7 +28,8 @@ is; otherwise (low + high) / 2.
 ## data/normalized/<level>/<report slug>/<YYYY-MM>.csv.gz — one row per kept MARS quote
 
 `date, series, commodity (exact MARS name), variety, package, origin, env, item_size, organic,
-low, high, mostly_low, mostly_high, mid, market (terminal only), slug`. Text fields are
+grade, storage, low, high, mostly_low, mostly_high, mid, market (terminal only), slug`. Grade and
+storage (e.g. controlled atmosphere for apples) are kept for checking but not used to match. Text fields are
 normalised as above ("N/A" becomes empty; item size loses the words "size" and "film wrapped");
 prices are as published. Kept: rows whose commodity matches a series pattern, with a price,
 and with no quality/appearance/condition note and no per-unit sale (PER LB, PER JAR).
