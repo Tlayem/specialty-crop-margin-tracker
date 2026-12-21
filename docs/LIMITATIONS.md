@@ -8,8 +8,8 @@
 3. **Timing.** Shipping-point and terminal quotes are gathered separately. Weekly aggregation
    lines them up by calendar week, not by the load that moved between them; in a fast market
    part of the spread is timing.
-4. **Label matching is exact.** A line matches only when variety, package and origin labels
-   agree after light normalisation. Wording differences (e.g. "cartons 2 layer" vs
+4. **Label matching is exact.** A line matches only when variety, package, origin, growing
+   environment, organic status and grade agree after light normalisation. Wording differences (e.g. "cartons 2 layer" vs
    "2 layer cartons") stop a match rather than create a wrong one, so coverage is
    conservative and lines can drop in and out.
 5. **Which shipping points exist.** The shipping-point side is only as wide as the Market News
@@ -40,3 +40,12 @@
     and QA section 4 lists them.
 14. **Multi-state shipping districts.** The Appalachian apple district (MD, PA, VA, WV) cannot
     be tied to one state, so those quotes do not match terminal quotes that name a state.
+15. **District labels can cover more than one state.** The Columbia Basin onion district takes
+    in Umatilla County, Oregon, as well as Washington; Market News reports it as Washington
+    on the terminal side, so the line is labelled WA.
+16. **Ripening between the two levels.** Florida mature-green tomatoes are shipped green and
+    ripened after they leave the shipping point, so the terminal quote is for a different stage
+    of the product. Their spread can be close to zero or negative in some weeks, and this is
+    what the reports show, not an error.
+17. **Repacked produce.** Terminal quotes for repacked onions and potatoes carry no origin, so
+    they cannot be matched to a shipping point and are left out of the spreads.
