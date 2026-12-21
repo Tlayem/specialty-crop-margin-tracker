@@ -1,13 +1,13 @@
 {
   "quotes_shipping": 238103,
-  "quotes_terminal": 1425317,
-  "size_weeks_shipping": 75577,
-  "size_weeks_terminal_all": 175033,
+  "quotes_terminal": 1425682,
+  "size_weeks_shipping": 75798,
+  "size_weeks_terminal_all": 174785,
   "size_weeks_matched_all": 31358,
-  "lines_shipping": 498,
-  "lines_terminal": 3048,
-  "lines_both_levels": 301,
+  "lines_shipping": 505,
+  "lines_terminal": 2995,
+  "lines_both_levels": 302,
   "lines_matched": 262,
-  "rows_out": 67593,
-  "built_utc": "2026-12-20 23:41"
+  "rows_out": 68037,
+  "built_utc": "2026-12-21 19:06"
 }

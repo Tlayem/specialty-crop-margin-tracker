@@ -1,6 +1,6 @@
 # MARS schema report
 
-Generated 2026-12-20 22:37 UTC. 1054 reports in the catalogue; 59 chosen (23 shipping point, 36 terminal).
+Generated 2026-12-21 18:04 UTC. 1054 reports in the catalogue; 59 chosen (23 shipping point, 36 terminal).
 
 
 ## Shipping point
@@ -39,6 +39,7 @@ Probe: BR_FV110, week to 2026-12-18 — `https://marsapi.ams.usda.gov/services/v
 | condition | `cond` |
 | district | `district` |
 | env | `env` |
+| grade | `grade` |
 | high | `high_price` |
 | item_size | `item_size` |
 | low | `low_price` |
@@ -50,6 +51,7 @@ Probe: BR_FV110, week to 2026-12-18 — `https://marsapi.ams.usda.gov/services/v
 | quality | `quality` |
 | report_date | `report_date` |
 | slug | `slug_name` |
+| storage | `storage` |
 | unit_sales | `unit_sales` |
 | variety | `var` |
 
@@ -153,6 +155,7 @@ Probe: AJ_FV010, week to 2026-12-18 — `https://marsapi.ams.usda.gov/services/v
 | condition | `condition` |
 | district | `district` |
 | env | `environment` |
+| grade | `grade` |
 | high | `high_price` |
 | item_size | `item_size` |
 | low | `low_price` |
@@ -165,38 +168,39 @@ Probe: AJ_FV010, week to 2026-12-18 — `https://marsapi.ams.usda.gov/services/v
 | quality | `quality` |
 | report_date | `report_date` |
 | slug | `slug_name` |
+| storage | `storage` |
 | unit_sales | `unit_sales` |
 | variety | `variety` |
 
 All keys with an example value:
 
-- `appearance`: 'Fine Appearance'
+- `appearance`: 'N/A'
 - `category`: 'Fruits'
-- `commodity`: 'Apple Pears'
+- `commodity`: 'Blueberries'
 - `commodity_comments`: 'None'
 - `condition`: 'N/A'
 - `crop`: 'N/A'
-- `district`: 'SAN JOAQUIN VALLEY CALIFORNIA'
+- `district`: 'N/A'
 - `environment`: 'N/A'
 - `grade`: 'N/A'
 - `group`: 'Specialty Crops'
-- `high_price`: '50.00'
-- `item_size`: '16s'
-- `low_price`: '48.00'
+- `high_price`: '51.00'
+- `item_size`: 'large'
+- `low_price`: '49.00'
 - `market_location_city`: 'Atlanta'
 - `market_location_name`: 'Atlanta Terminal Market'
 - `market_location_state`: 'GA'
-- `market_tone_comments`: 'MARKET FINE APPEARANCE SLIGHTLY LOWER, OTHERS STEADY'
+- `market_tone_comments`: 'MARKET ABOUT STEADY'
 - `market_type`: 'Terminal'
 - `mostly_high_price`: 'None'
 - `mostly_low_price`: 'None'
-- `offerings_comments`: 'OFFERINGS VERY LIGHT'
+- `offerings_comments`: 'OFFERINGS CHILE VERY LIGHT'
 - `office_city`: 'Forest Park'
 - `office_name`: 'Atlanta (Forest Park), Georgia - SC'
 - `office_state`: 'GA'
 - `organic`: 'N'
-- `origin`: 'California'
-- `package`: 'cartons 1 layer'
+- `origin`: 'Peru'
+- `package`: 'flats 12 1-pint cups with lids'
 - `properties`: 'None'
 - `published_date`: '12/18/2026 11:00:17'
 - `quality`: 'N/A'
@@ -214,6 +218,12 @@ All keys with an example value:
 - `storage`: 'N/A'
 - `transportation_mode`: 'N/A'
 - `unit_sales`: 'N/A'
-- `variety`: 'VARIETY NOT MARKED'
+- `variety`: 'N/A'
 
 Commodities in this issue (→ tracker series): Apple Pears, Apples (→ apples), Apples Processed, Avocados (→ avocados), Bananas, Blackberries, Blood Orange, Blueberries, Breadfruit, Cactus Pears, Cantaloupes, Cape Gooseberries (Physalis), Carambola - Star Fruit, Cherimoya, Clementines, Coconuts, Cranberries, Dates, Dekopon (Shiranui), Dragon Fruit (Pitaya), Figs, Grapefruit, Grapes (→ grapes), Guava, Honeydews, Jackfruit, Kiwano (Horned Melon), Kiwifruit, Kumquats, Lemons, Limes, Lychee, Mangoes, Meyer Lemon, Nectarines, Oranges (→ oranges), Papaya, Peaches, Pears, Pepino, Persimmons, Pineapples, Plantains, Plums, Pomegranates, Pummelo, Quince, Rambutan, Raspberries, Satsuma, Sour Orange Citrus, Strawberries (→ strawberries), Tamarind, Tangelos, Tangerines, Tejocote (Mexican Hawthorn), Watermelons (→ watermelons)
+
+## Sample rows with no recognisable origin
+
+- MB_FV110: `{"report_date": "12/18/2026", "report_begin_date": "12/18/2026", "report_end_date": "12/18/2026", "published_date": "12/18/2026 13:53:41", "market_type": "Shipping Point", "market_location_name": "Inwood FOB SC", "market_location_city": "Inwood FOB SC", "slug_id": 2394, "slug_name": "MB_FV110", "reporting_city": "Inwood, West Virginia", "district": "APPALACHIAN DISTRICT (MD, PA, VA, WV)", "basis_of_sale": "Sales F.O.B. Shipping Point and/or Delivered Sales, Shipping Point Basis", "grp": "Fruits", "commodity": "Apples", "organic": "N", "var": "FUJI", "pkg": "cartons 12 3-lb film bags", "grade":`
+- MB_FV110: `{"report_date": "12/18/2026", "report_begin_date": "12/18/2026", "report_end_date": "12/18/2026", "published_date": "12/18/2026 13:53:41", "market_type": "Shipping Point", "market_location_name": "Inwood FOB SC", "market_location_city": "Inwood FOB SC", "slug_id": 2394, "slug_name": "MB_FV110", "reporting_city": "Inwood, West Virginia", "district": "APPALACHIAN DISTRICT (MD, PA, VA, WV)", "basis_of_sale": "Sales F.O.B. Shipping Point and/or Delivered Sales, Shipping Point Basis", "grp": "Fruits", "commodity": "Apples", "organic": "N", "var": "GALA", "pkg": "cartons 12 3-lb film bags", "grade":`
+- MB_FV110: `{"report_date": "12/18/2026", "report_begin_date": "12/18/2026", "report_end_date": "12/18/2026", "published_date": "12/18/2026 13:53:41", "market_type": "Shipping Point", "market_location_name": "Inwood FOB SC", "market_location_city": "Inwood FOB SC", "slug_id": 2394, "slug_name": "MB_FV110", "reporting_city": "Inwood, West Virginia", "district": "APPALACHIAN DISTRICT (MD, PA, VA, WV)", "basis_of_sale": "Sales F.O.B. Shipping Point and/or Delivered Sales, Shipping Point Basis", "grp": "Fruits", "commodity": "Apples", "organic": "N", "var": "GALA", "pkg": "cartons tray pack", "grade": "U.S. E`
