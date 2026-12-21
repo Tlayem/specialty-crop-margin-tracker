@@ -32,7 +32,7 @@
     "slug_id": "2390",
     "slug_name": "FR_FV110",
     "title": "Fresno Shipping Point Fruit Prices (FR_FV110)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -53,7 +53,7 @@
     "slug_id": "2393",
     "slug_name": "IF_FV130",
     "title": "Idaho Falls Shipping Point Onions and Potatoes Prices (IF_FV130)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -74,7 +74,7 @@
     "slug_id": "2394",
     "slug_name": "MB_FV110",
     "title": "Inwood Shipping Point Fruit Prices (MB_FV110)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -116,7 +116,7 @@
     "slug_id": "2400",
     "slug_name": "OR_FV120",
     "title": "Orlando Shipping Point Vegetables Prices (OR_FV120)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -130,28 +130,28 @@
     "slug_id": "2405",
     "slug_name": "RA_FV120",
     "title": "Raleigh Shipping Point Vegetables Prices (RA_FV120)",
-    "last_report_date": "2026-12-14"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
     "slug_id": "2411",
     "slug_name": "TH_FV120",
     "title": "Thomasville Shipping Point Vegetables Prices (TH_FV120)",
-    "last_report_date": "2026-12-14"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
     "slug_id": "2410",
     "slug_name": "TV_FV120",
     "title": "Thomasville Shipping Point Vegetables Prices (TV_FV120)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
     "slug_id": "2412",
     "slug_name": "YA_FV110",
     "title": "YAKIMA Shipping Point Fruit Prices (YA_FV110)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "shipping",
@@ -291,7 +291,7 @@
     "slug_id": "2306",
     "slug_name": "HC_FV010",
     "title": "Los Angeles Terminal Market Fruit Prices (HC_FV010)",
-    "last_report_date": "2026-12-18"
+    "last_report_date": "2026-12-21"
   },
   {
     "level": "terminal",
