@@ -160,7 +160,7 @@ footer { color: var(--text-secondary); font-size: 13px; padding: 10px 0 40px; }
 
 <section class="card prose" aria-labelledby="h-methods">
   <h2 id="h-methods">How the spreads are built</h2>
-  <p>Every quote comes from USDA Agricultural Marketing Service Specialty Crops Market News, pulled from the My Market News API: all shipping-point reports (prices f.o.b. at the growing district or port of entry) and all terminal-market reports (wholesale prices from first receivers in city terminal markets).</p>
+  <p>Every quote comes from USDA Agricultural Marketing Service Specialty Crops Market News, pulled report by report from the My Market News API: the U.S. shipping-point price reports for fruit, vegetables, and onions and potatoes (prices f.o.b. at the growing district or port of entry), and the terminal-market price reports for the same groups in twelve U.S. cities (wholesale prices from first receivers).</p>
   <ol>
     <li><strong>Quote price.</strong> The midpoint of the reported "mostly" range where one is given, otherwise the midpoint of the low–high range.</li>
     <li><strong>Product line.</strong> Quotes are matched on commodity, variety, package, origin (state or country), growing environment (for example greenhouse) and organic status, so both sides price the same product in the same pack. A terminal origin such as "Arizona-California" matches shipping-point quotes from either state. Quotes flagged for quality, appearance or condition, and per-unit prices, are left out.</li>
@@ -192,7 +192,8 @@ footer { color: var(--text-secondary); font-size: 13px; padding: 10px 0 40px; }
 "use strict";
 const ALL = "All terminals";
 const $ = (s, el = document) => el.querySelector(s);
-const fmt$ = v => v == null ? "–" : (Math.abs(v) < 2 ? "$" + v.toFixed(3) : "$" + v.toFixed(2));
+// the data are stored to the cent, so two decimals; negatives read −$0.51
+const fmt$ = v => v == null ? "–" : (v < 0 ? "−" : "") + "$" + Math.abs(v).toFixed(2);
 const fmtPct = v => v == null ? "–" : (v * 100).toFixed(1) + "%";
 const fmtX = v => v == null ? "–" : v.toFixed(2) + "×";
 const fmtDate = s => new Date(s + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric" });
