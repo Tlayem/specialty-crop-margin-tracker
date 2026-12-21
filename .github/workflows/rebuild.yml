@@ -30,6 +30,8 @@ jobs:
       MARS_API_KEY: ${{ secrets.MARS_API_KEY }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main          # always the latest main, even if this run waited in the queue
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -50,7 +52,12 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data config site/data
           git diff --cached --quiet || git commit -m "Weekly rebuild $(date -u +%Y-%m-%d)"
-          git push
+          # if someone pushed while this run was working, replay this commit on top and retry
+          for i in 1 2 3; do
+            git push && break
+            git pull --rebase -X theirs origin main
+          done
+          git push   # fails the run loudly if the save still did not go through
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
