@@ -16,13 +16,13 @@ import pandas as pd
 from common import CONFIG, PROC, SITE, load_json, write_json
 
 ALL = "All terminals"
-KEYS = ["variety", "package", "origin", "env", "organic"]
+KEYS = ["variety", "package", "origin", "env", "organic", "grade"]
 MIN_WEEKS = 8
 
 
 def key(r):
     return "|".join([r["variety"], r["package"], r["origin"], r["env"],
-                     "organic" if r["organic"] else "conv"])
+                     "organic" if r["organic"] else "conv", r["grade"]])
 
 
 def main():
@@ -33,7 +33,8 @@ def main():
     cfg = load_json(CONFIG / "commodities.json")
     stats = load_json(PROC / "stats.json")
     df = pd.read_csv(PROC / "spreads_weekly.csv", keep_default_na=False,
-                     dtype={"variety": str, "package": str, "origin": str, "env": str, "market": str})
+                     dtype={"variety": str, "package": str, "origin": str, "env": str, "grade": str,
+                            "market": str})
     df["organic"] = df["organic"].astype(str).str.lower().eq("true")
     df["key"] = df.apply(key, axis=1)
     latest = stats["latest_week"]
@@ -60,6 +61,7 @@ def main():
             data[k] = markets
             lines.append({"key": k, "variety": first["variety"], "package": first["package"],
                           "origin": first["origin"], "env": first["env"], "organic": bool(first["organic"]),
+                          "grade": first["grade"],
                           "weeks": int(allg["week"].nunique()), "last_week": allg["week"].iloc[-1],
                           "markets": sorted(m for m in markets if m != ALL)})
         lines.sort(key=lambda l: (-l["weeks"], l["key"]))

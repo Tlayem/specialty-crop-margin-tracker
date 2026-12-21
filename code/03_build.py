@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Step 3: match shipping-point and terminal quotes and compute weekly spreads.
 
-Product line = commodity × variety × package × origin × growing environment × organic. Within a line and week:
+Product line = commodity × variety × package × origin × growing environment × organic × grade. Within a line and week:
   1. each level's price for an item size = median quote midpoint across report days
      (terminal: across all terminal cities for "All terminals", or within one city);
   2. sizes reported at BOTH levels that week are kept (size-matched);
@@ -17,7 +17,7 @@ import pandas as pd
 
 from common import CONFIG, NORM, PROC, load_json, write_json
 
-KEYS = ["series", "variety", "package", "origin", "env", "organic"]
+KEYS = ["series", "variety", "package", "origin", "env", "organic", "grade"]
 ALL = "All terminals"
 
 

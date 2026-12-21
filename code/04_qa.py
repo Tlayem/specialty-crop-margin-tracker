@@ -17,13 +17,13 @@ import pandas as pd
 from common import CONFIG, NORM, PROC, STATE_CODES, COUNTRY_CODES, COUNTRIES, load_json, write_json
 
 ALL = "All terminals"
-KEYS = ["series", "variety", "package", "origin", "env", "organic"]
+KEYS = ["series", "variety", "package", "origin", "env", "organic", "grade"]
 MIN_WEEKS = 8
 
 
 def line_key(r):
     return "|".join([r["variety"], r["package"], r["origin"], r["env"],
-                     "organic" if r["organic"] else "conv"])
+                     "organic" if r["organic"] else "conv", r["grade"]])
 
 
 def headlines(df):
@@ -48,7 +48,8 @@ def main():
                 names[sid][level][nm] += n
     log = load_json(PROC / "build_log.json", {})
     df = pd.read_csv(PROC / "spreads_weekly.csv", keep_default_na=False,
-                     dtype={"variety": str, "package": str, "origin": str, "env": str, "market": str})
+                     dtype={"variety": str, "package": str, "origin": str, "env": str, "grade": str,
+                            "market": str})
     df["week"] = pd.to_datetime(df["week"])
     df["organic"] = df["organic"].astype(str).str.lower().eq("true")
     fails, warns, out = [], [], []

@@ -73,7 +73,8 @@ def main():
     # rows whose origin the parser cannot place: show their raw fields, to improve the rules
     from common import normalize
     lines.append("\n## Sample rows with no recognisable origin\n")
-    probes = [c for c in chosen if c["slug_name"].endswith(("FV030", "FV110"))][:6]
+    probes = ([c for c in chosen if c["level"] == "terminal" and c["slug_name"].endswith("FV030")][:3] +
+              [c for c in chosen if c["level"] == "shipping" and c["slug_name"].endswith("FV110")][:3])
     for c in probes:
         last = dt.date.fromisoformat(c["last_report_date"])
         recs, _ = client.details(c["slug_id"], last - dt.timedelta(days=6), last)
