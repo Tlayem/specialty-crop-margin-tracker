@@ -34,3 +34,9 @@
    older months are frozen unless a full refresh is run.
 12. **Coverage window.** Starts 2024-01-01, after terminal data moved to My Market News; the
     tracker does not use the retired Market News Portal archive.
+13. **Stale shipping-point quotes.** Some shipping-point lines (New York and Michigan apples
+    late in the storage season) repeat the same f.o.b. range for weeks while terminal prices
+    move, which produces weeks where the terminal price sits well below f.o.b. They are kept,
+    and QA section 4 lists them.
+14. **Multi-state shipping districts.** The Appalachian apple district (MD, PA, VA, WV) cannot
+    be tied to one state, so those quotes do not match terminal quotes that name a state.
