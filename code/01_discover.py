@@ -12,6 +12,7 @@ Writes
 """
 
 import datetime as dt
+import json
 import re
 
 from common import (CONFIG, RAW, LEVELS, MarsClient, extract_results, load_json, parse_date,
@@ -69,6 +70,24 @@ def main():
         names = sorted({str(r.get(fmap.get("commodity", "commodity"), "")) for r in recs})
         lines.append("\nCommodities in this issue (→ tracker series): " +
                      ", ".join(f"{n} (→ {match(n)})" if match(n) else n for n in names))
+    # rows whose origin the parser cannot place: show their raw fields, to improve the rules
+    from common import normalize
+    lines.append("\n## Sample rows with no recognisable origin\n")
+    probes = [c for c in chosen if c["slug_name"].endswith(("FV030", "FV110"))][:6]
+    for c in probes:
+        last = dt.date.fromisoformat(c["last_report_date"])
+        recs, _ = client.details(c["slug_id"], last - dt.timedelta(days=6), last)
+        blank = []
+        for r in recs:
+            k = normalize([r], c["level"], match)
+            if k and not k[0]["origin"]:
+                blank.append(r)
+            if len(blank) == 3:
+                break
+        for r in blank:
+            show = {k: v for k, v in r.items() if v not in (None, "", "N/A") and k not in
+                    ("report_narrative", "report_title", "office_name", "office_city", "office_state")}
+            lines.append(f"- {c['slug_name']}: `{json.dumps(show)[:600]}`")
     RAW.mkdir(parents=True, exist_ok=True)
     (RAW / "schema_report.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"chose {len(chosen)} reports; wrote config/reports.json and data/raw/schema_report.md")

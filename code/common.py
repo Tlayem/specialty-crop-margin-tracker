@@ -45,6 +45,8 @@ FIELD_ALIASES = {
     "appearance": ["appearance", "appear"],
     "condition": ["condition", "cond"],
     "unit_sales": ["unit_sales"],
+    "grade": ["grade"],
+    "storage": ["storage"],
     "low": ["low_price", "price_low", "low"],
     "high": ["high_price", "price_high", "high"],
     "mostly_low": ["mostly_low_price", "mostly_low"],
@@ -55,7 +57,8 @@ FIELD_ALIASES = {
 REQUIRED = ["report_date", "commodity", "package", "low", "high"]
 
 NORM_COLUMNS = ["date", "series", "commodity", "variety", "package", "origin", "env", "item_size",
-                "organic", "low", "high", "mostly_low", "mostly_high", "mid", "market", "slug"]
+                "organic", "grade", "storage", "low", "high", "mostly_low", "mostly_high", "mid",
+                "market", "slug"]
 
 US_STATES = {
     "ALABAMA": "AL", "ALASKA": "AK", "ARIZONA": "AZ", "ARKANSAS": "AR", "CALIFORNIA": "CA",
@@ -77,6 +80,9 @@ STATE_CODES = set(US_STATES.values())
 COUNTRY_CODES = {"MX": "Mexico", "CL": "Chile", "PE": "Peru", "GU": "Guatemala",
                  "HN": "Honduras", "CR": "Costa Rica", "NZ": "New Zealand", "EC": "Ecuador",
                  "CN": "Canada", "SA": "South Africa"}
+# Place names seen in MARS origins that are not a state or country name
+PLACE_ALIASES = {"LONG ISLAND": "NY", "UNITED STATES": "US"}
+
 COUNTRIES = ["MEXICO", "CANADA", "CHILE", "PERU", "GUATEMALA", "COSTA RICA", "HONDURAS",
              "COLOMBIA", "ECUADOR", "NEW ZEALAND", "ARGENTINA", "SOUTH AFRICA", "MOROCCO",
              "DOMINICAN REPUBLIC", "NETHERLANDS", "SPAIN", "ISRAEL", "BRAZIL", "AUSTRALIA",
@@ -271,10 +277,15 @@ def norm_origin(origin, district="", comments=""):
     sentence of `commodity_comments` ("DOMINICAN REPUBLIC. Via Air.").
     """
     o = re.sub(r"\s+", " ", str(origin or "")).strip()
-    if o and o.upper() != "N/A":
-        parts = [p.strip() for p in o.split("-")]
-        if len(parts) > 1 and all(p.upper() in US_STATES for p in parts):
-            return "-".join(US_STATES[p.upper()] for p in parts)
+    if o.upper() in ("N/A", "NONE", "NULL"):
+        o = ""   # MARS sometimes writes the word "None" for a missing origin
+    if o.upper() in PLACE_ALIASES:
+        return PLACE_ALIASES[o.upper()]
+    if o:
+        expand = lambda p: re.sub(r"^(N|S|W)\.? ", lambda m: {"N": "NORTH ", "S": "SOUTH ", "W": "WEST "}[m.group(1)], p.upper())
+        parts = [expand(p.strip()) for p in o.split("-")]
+        if len(parts) > 1 and all(p in US_STATES for p in parts):
+            return "-".join(US_STATES[p] for p in parts)
         hit = _recognise(o)
         return hit or (o.title() if len(o) > 2 else o.upper())
     d = str(district or "")
@@ -355,6 +366,8 @@ def normalize(records, level, match=None):
             "env": clean_text(g(r, "env")),
             "item_size": norm_size(g(r, "item_size")),
             "organic": to_organic(g(r, "organic")),
+            "grade": clean_text(g(r, "grade")),
+            "storage": clean_text(g(r, "storage")),
             "low": low, "high": high, "mostly_low": ml, "mostly_high": mh,
             "mid": round(mid, 4),
             "market": (str(g(r, "market") or "").strip() if level == "terminal" else ""),
