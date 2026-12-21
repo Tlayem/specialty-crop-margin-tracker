@@ -208,7 +208,8 @@ let SUMMARY = [], META = {};
 
 // "u.s. extra fancy" -> "U.S. Extra Fancy", "wa extra fancy" -> "WA Extra Fancy"
 const niceGrade = g => (g || "").split(" ").filter(Boolean)
-  .map(w => /^(u\.s\.|wa|cd|ca)$/i.test(w) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1)).join(" ");
+  .map((w, i) => /^(u\.s\.|wa|cd|ca)$/i.test(w) ? w.toUpperCase()
+    : (i > 0 && /^(or|and|of)$/i.test(w)) ? w.toLowerCase() : w[0].toUpperCase() + w.slice(1)).join(" ");
 function lineLabel(l) {
   const parts = [l.variety, l.package, l.origin, l.env, niceGrade(l.grade)].filter(Boolean);
   if (l.organic) parts.push("organic");
