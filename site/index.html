@@ -163,7 +163,7 @@ footer { color: var(--text-secondary); font-size: 13px; padding: 10px 0 40px; }
   <p>Every quote comes from USDA Agricultural Marketing Service Specialty Crops Market News, pulled report by report from the My Market News API: the U.S. shipping-point price reports for fruit, vegetables, and onions and potatoes (prices f.o.b. at the growing district or port of entry), and the terminal-market price reports for the same groups in twelve U.S. cities (wholesale prices from first receivers).</p>
   <ol>
     <li><strong>Quote price.</strong> The midpoint of the reported "mostly" range where one is given, otherwise the midpoint of the low–high range.</li>
-    <li><strong>Product line.</strong> Quotes are matched on commodity, variety, package, origin (state or country), growing environment (for example greenhouse) and organic status, so both sides price the same product in the same pack. A terminal origin such as "Arizona-California" matches shipping-point quotes from either state. Quotes flagged for quality, appearance or condition, and per-unit prices, are left out.</li>
+    <li><strong>Product line.</strong> Quotes are matched on commodity, variety, package, origin (state or country), growing environment (for example greenhouse), organic status and grade (for example U.S. Extra Fancy), so both sides price the same product in the same pack. A terminal origin such as "Arizona-California" matches shipping-point quotes from either state. Quotes flagged for quality, appearance or condition, and per-unit prices, are left out.</li>
     <li><strong>Size matching.</strong> Within a line and week, each level's price for an item size is the median quote across report days (terminal: across all terminal cities, or within the city selected). Only sizes quoted at both levels that week are kept.</li>
     <li><strong>Line price and spread.</strong> The weekly line price is the average across matched sizes, each size weighted equally. Spread = terminal price − f.o.b. price; spread share = spread ÷ terminal price; markup = terminal ÷ f.o.b.</li>
     <li><strong>Weeks.</strong> Monday–Sunday weeks, labelled by the Monday. The current, unfinished week is left out. Lines appear here once they have at least <span id="minw">8</span> matched weeks; the full dataset keeps every matched week.</li>
@@ -206,14 +206,17 @@ const css = name => getComputedStyle(document.documentElement).getPropertyValue(
 const state = { com: null, line: null, mkt: ALL, range: 0, measure: "share", cache: {} };
 let SUMMARY = [], META = {};
 
+// "u.s. extra fancy" -> "U.S. Extra Fancy", "wa extra fancy" -> "WA Extra Fancy"
+const niceGrade = g => (g || "").split(" ").filter(Boolean)
+  .map(w => /^(u\.s\.|wa|cd|ca)$/i.test(w) ? w.toUpperCase() : w[0].toUpperCase() + w.slice(1)).join(" ");
 function lineLabel(l) {
-  const parts = [l.variety, l.package, l.origin, l.env].filter(Boolean);
+  const parts = [l.variety, l.package, l.origin, l.env, niceGrade(l.grade)].filter(Boolean);
   if (l.organic) parts.push("organic");
   return parts.join(" · ") || "(unlabelled line)";
 }
 function keyLabel(k) {
-  const [variety, pkg, origin, env, org] = k.split("|");
-  return lineLabel({ variety, package: pkg, origin, env, organic: org === "organic" });
+  const [variety, pkg, origin, env, org, grade] = k.split("|");
+  return lineLabel({ variety, package: pkg, origin, env, grade, organic: org === "organic" });
 }
 
 async function getJSON(u) { const r = await fetch(u, { cache: "no-cache" }); if (!r.ok) throw new Error(u); return r.json(); }
@@ -418,10 +421,10 @@ function draw() {
 
 function download() {
   const rows = series(), s = state.cache[state.com];
-  const [variety, pkg, origin, env, org] = state.line.split("|");
+  const [variety, pkg, origin, env, org, grade] = state.line.split("|");
   const q = v => /[",\n]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v;
-  const lines = ["commodity,variety,package,origin,env,organic,market,week,fob,terminal,spread,spread_share,markup,n_sizes"];
-  rows.forEach(r => lines.push([s.label, variety, pkg, origin, env, org === "organic", state.mkt, r.w, r.f, r.t,
+  const lines = ["commodity,variety,package,origin,env,organic,grade,market,week,fob,terminal,spread,spread_share,markup,n_sizes"];
+  rows.forEach(r => lines.push([s.label, variety, pkg, origin, env, org === "organic", grade || "", state.mkt, r.w, r.f, r.t,
     r.spread.toFixed(2), r.share.toFixed(4), r.markup.toFixed(3), r.n].map(v => q(String(v))).join(",")));
   if (META.fixture) lines.unshift("# SYNTHETIC TEST DATA - not USDA prices");
   const a = el("a", { href: URL.createObjectURL(new Blob([lines.join("\n") + "\n"], { type: "text/csv" })),
