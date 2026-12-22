@@ -54,7 +54,7 @@ Then Settings → Secrets and variables → Actions → **Variables** tab → Ne
 - Save PDFs of the live site, the Zenodo record and the GitHub repository page.
 - Future CV line (Interactive public resources):
   *The Specialty Crop Margin Tracker — shipping-point to terminal spreads by commodity, rebuilt
-  on a schedule. https://tlayem.github.io/specialty-crop-margin-tracker/ (doi:[DOI])*
+  on a schedule. https://tlayem.github.io/specialty-crop-margin-tracker/ (doi:10.5281/zenodo.25510875)*
 
 ## Later
 Weekly data commits do **not** create Zenodo versions; only GitHub releases do. Cut a release
