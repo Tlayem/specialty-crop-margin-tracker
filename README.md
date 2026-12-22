@@ -1,14 +1,14 @@
 # The Specialty Crop Margin Tracker
 
-**Status: DRAFT v1.0.0, under author verification. Not yet released.**
+**Status: v1.0.0, released 21 December 2026. Rebuilt every Monday from USDA AMS Market News.**
 
 Weekly shipping-point to terminal-market price spreads for 12 fresh fruits and vegetables
 (lettuce split into iceberg and romaine, 13 series), matched product line by product line
 and rebuilt every Monday from USDA AMS Specialty Crops Market News.
 
-- Live site: https://tlayem.github.io/specialty-crop-margin-tracker/ (after the first run)
+- Live site: https://tlayem.github.io/specialty-crop-margin-tracker/
 - Dataset: `data/processed/spreads_weekly.csv` (see `docs/CODEBOOK.md`)
-- Archived release: Zenodo DOI to be added after the Zenodo release
+- Archived release: Zenodo, DOI [10.5281/zenodo.25510875](https://doi.org/10.5281/zenodo.25510875)
 
 ## What it answers
 
