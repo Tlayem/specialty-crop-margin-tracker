@@ -1,0 +1,29 @@
+{
+  "title": "The Specialty Crop Margin Tracker",
+  "upload_type": "software",
+  "description": "<p><strong>The Specialty Crop Margin Tracker</strong> is a weekly, open data resource on fresh-produce marketing margins in the United States. For 12 fruits and vegetables, it sets the price a shipper receives at the shipping point next to the price a wholesaler charges on a city terminal market for the same product, and it publishes the gap between the two. The data, charts and code are rebuilt every Monday from USDA Agricultural Marketing Service Market News.</p>\n<p><strong>Who it is for</strong><br>Researchers studying price transmission and marketing margins in the produce chain; growers, shippers and buyers comparing what a product earns at the farm gate with what it sells for in a city; and teachers who need current, real examples of farm-to-wholesale spreads.</p>\n<p><strong>What it measures</strong><br>For each matched product line and week, the tracker reports five figures: the f.o.b. price at the shipping point, the terminal-market price, the spread (terminal minus f.o.b.), the spread share (spread as a share of the terminal price) and the markup (terminal ÷ f.o.b.). Each figure is available for all terminal markets combined and for each of 12 U.S. cities.</p>\n<p>Commodities: tomatoes, iceberg lettuce, romaine lettuce, potatoes, dry onions, carrots, broccoli, strawberries, apples, oranges, grapes, avocados and watermelons. Weekly coverage runs from January 2024 to the present.</p>\n<p><strong>How lines are matched</strong><br>Shipping-point and terminal quotes are paired only when commodity, variety, package, origin, growing environment, organic status and grade all agree. Item sizes are then compared within the same week. Quotes with quality, appearance or condition notes are left out. When labels differ between reports, the quotes are not matched, so coverage errs on the conservative side.</p>\n<p><strong>Release in numbers</strong><br>– 59 USDA price reports: 23 shipping point, 36 terminal market<br>– 238,103 shipping-point quotes and about 1.43 million terminal quotes at version 1.0.0<br>– 270 matched product lines with at least 8 weeks of data at version 1.0.0</p>\n<p><strong>How it was checked</strong><br>Every rebuild runs a quality report that stops publication on a hard error and logs the source, date, size and checksum of every download. Before the first release, the maintainer checked the tracker's figures line by line against the published USDA reports for 16 December 2026, covering onions, iceberg lettuce, avocados, strawberries and tomatoes at the shipping point and on the Atlanta terminal market.</p>\n<p><strong>Reading the spread correctly</strong><br>The spread is a gross margin between two points in the chain, not profit. Shipping-point prices exclude freight, so the spread covers transport, handling, shrink, ripening and the receiver's margin. The repository documents its limitations in full.</p>\n<p><strong>Licence and citation</strong><br>Derived data: CC BY 4.0. Code: MIT. Source data: USDA AMS Market News, public domain; please credit the agency. This is not an official USDA product.</p>\n<p>Adesiyan, T. F. (2026). <em>The Specialty Crop Margin Tracker</em> [Interactive data resource]. Zenodo. https://doi.org/10.5281/zenodo.25510875</p>\n<p>Live site: <a href=\"https://tlayem.github.io/specialty-crop-margin-tracker/\">https://tlayem.github.io/specialty-crop-margin-tracker/</a><br>Repository: <a href=\"https://github.com/Tlayem/specialty-crop-margin-tracker\">https://github.com/Tlayem/specialty-crop-margin-tracker</a></p>",
+  "creators": [
+    {
+      "name": "Adesiyan, Taiwo Fausiyat",
+      "orcid": "0000-0002-2023-3624",
+      "affiliation": "Middle Tennessee State University, Murfreesboro, Tennessee, USA"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "marketing margins",
+    "price spreads",
+    "fresh produce",
+    "specialty crops",
+    "USDA Market News",
+    "terminal markets",
+    "shipping point"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://tlayem.github.io/specialty-crop-margin-tracker/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}
