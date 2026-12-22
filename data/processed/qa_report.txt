@@ -1,12 +1,12 @@
 SPECIALTY CROP MARGIN TRACKER — QA REPORT
-Built 2026-12-21 22:20 UTC
+Built 2026-12-22 03:26 UTC
 
 1. ROW COUNTS
-   quotes_shipping                 238,323
+   quotes_shipping                 238,414
    quotes_terminal               1,427,136
-   size_weeks_shipping              83,393
+   size_weeks_shipping              83,557
    size_weeks_terminal_all         194,480
-   size_weeks_matched_all           30,967
+   size_weeks_matched_all           31,020
    lines_shipping                      577
    lines_terminal                    3,880
    lines_both_levels                   316
